@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#161616" media="(prefers-color-scheme:dark)">
+<meta name="description" content="Check availability of the isent API, sign-in, documentation, and feedback portal. Updated every five minutes.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://d391kx1p0m8vod.cloudfront.net; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>System status · isent</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="status.js" defer></script>
+</head>
+<body>
+<header>
+  <a href="https://isent.dev" aria-label="isent home"><picture><source media="(prefers-color-scheme:dark)" srcset="isent-wordmark-dark.png"><img src="isent-wordmark-light.png" width="78" height="24" alt="isent"></picture></a>
+  <a href="https://docs.isent.dev/">Documentation ↗</a>
+</header>
+<main>
+  <h1>System status</h1>
+  <section class="summary" aria-live="polite" aria-atomic="true">
+    <span class="signal" aria-hidden="true"></span>
+    <div><h2 id="headline">Checking availability…</h2><p id="when">Waiting for the latest measurements.</p></div>
+  </section>
+  <noscript>Enable JavaScript to see live measurements.</noscript>
+  <div class="section-title"><h2>Services</h2><span>Last 24 hours · UTC</span></div>
+  <div id="services"></div>
+  <div class="legend">
+    <span><i class="up"></i>Passed</span>
+    <span><i class="down"></i>Failure observed</span>
+    <span><i></i>No data</span>
+  </div>
+  <section class="details">
+    <h2>What we check</h2>
+    <p>Independent checks run every five minutes from the eastern United States. Each bar represents one hour. A single failed check marks the hour. The current hour is on the right.</p>
+    <p>These checks measure website and API availability. They don’t measure inbox placement or delivery to individual email providers.</p>
+    <details><summary>Recent failed checks</summary><div id="history">Waiting for measurements.</div></details>
+  </section>
+</main>
+<footer><a href="https://isent.dev/contact">Report a problem ↗</a><a href="https://isent.dev/">isent.dev ↗</a></footer>
+</body>
+</html>
